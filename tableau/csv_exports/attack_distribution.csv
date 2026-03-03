@@ -1,15 +1,3 @@
-attack_cat,count
-Exploits,44525
-Analysis,2677
-Reconnaissance,1759
-DoS,16353
-Worms,174
- Fuzzers,5051
-Shellcode,223
-,2218764
-Backdoors,534
-Generic,215481
- Shellcode ,1288
- Fuzzers ,19195
- Reconnaissance ,12228
-Backdoor,1795
+version https://git-lfs.github.com/spec/v1
+oid sha256:2e9b58a101cee4c4261d71129dbe81759adf49d5d4bc1a7c4380db9e73fbe0f6
+size 222
